@@ -132,15 +132,15 @@
     display: grid; grid-template-columns: 1fr; gap: 15px; margin-bottom: 30px;
   }
   .radio-opt {
-    display: flex; align-items: center; gap: 20px; border: 2px solid #eee; 
-    border-radius: 12px; padding: 16px 20px; cursor: pointer; transition: all 0.2s;
+    display: flex; align-items: center; gap: 4px; border: 2px solid #eee; 
+    border-radius: 12px; padding: 16px 15px; cursor: pointer; transition: all 0.2s;
   }
   .radio-opt:hover { border-color: #008B8B; background: #f0fafa; }
   .radio-opt.selected { border-color: #008B8B; background: #e0f4f4; }
   .radio-opt input[type=radio] { 
     appearance: none; width: 22px; height: 22px; border: 2px solid #008B8B; 
     border-radius: 50%; flex-shrink: 0; position: relative; cursor: pointer; 
-    margin-right: 15px;
+    margin-right: 12px;
   }
   .radio-opt input[type=radio]:checked::after { 
     content: ''; position: absolute; inset: 3px; background: #008B8B; border-radius: 50%; 
@@ -265,7 +265,7 @@
 
         <div class="input-group">
           <label>How do you like being contacted?</label>
-          <div class="radio-grid" style="grid-template-columns: 1fr 1fr 1fr;">
+          <div class="radio-grid" style="grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));">
             <label class="radio-opt"><input type="radio" name="pref_contact" value="Email"><span>Email</span></label>
             <label class="radio-opt"><input type="radio" name="pref_contact" value="Text"><span>Text</span></label>
             <label class="radio-opt"><input type="radio" name="pref_contact" value="Phone"><span>Phone</span></label>
